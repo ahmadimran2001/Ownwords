@@ -1,0 +1,8 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ownwords",
+  "version": "0.1.0",
+  "description": "Edit English prose so it reads as the writer's own words without changing what it says.",
+  "license": "MIT",
+  "keywords": ["writing", "editing", "humanize", "prose"]
+}

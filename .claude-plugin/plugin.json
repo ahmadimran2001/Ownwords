@@ -1,0 +1,9 @@
+{
+  "name": "ownwords",
+  "displayName": "ownwords",
+  "version": "0.1.0",
+  "description": "Edit English prose so it reads as the writer's own words without changing what it says.",
+  "license": "MIT",
+  "keywords": ["writing", "editing", "humanize", "prose"],
+  "skills": ["./skills/"]
+}

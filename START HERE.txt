@@ -1,0 +1,23 @@
+ownwords
+========
+
+Windows
+1. Double-click "Install ownwords.cmd"
+2. The installer finds Claude, Codex / ChatGPT, Gemini, and Cursor
+3. It copies the skill into each app it finds
+4. Restart that app
+5. Ask: Humanize this:
+6. Paste your draft
+
+You do not need to open any skills folder yourself.
+
+Mac or Linux
+1. Open a terminal in this folder
+2. Run:  chmod +x install.sh
+3. Run:  ./install.sh
+4. Restart the app
+5. Ask: Humanize this:
+
+To remove on Windows, double-click "Uninstall ownwords.cmd".
+
+Read README.md for the folder names the installer uses.

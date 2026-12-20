@@ -1,0 +1,14 @@
+{
+  "name": "ownwords",
+  "owner": {
+    "name": "ownwords"
+  },
+  "description": "Local marketplace for the ownwords skill.",
+  "plugins": [
+    {
+      "name": "ownwords",
+      "source": "./",
+      "description": "Edit English prose so it reads as the writer's own words without changing what it says."
+    }
+  ]
+}

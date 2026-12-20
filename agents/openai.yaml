@@ -1,0 +1,4 @@
+interface:
+  display_name: ownwords
+  short_description: Humanize a draft without changing what it says.
+  default_prompt: Humanize this draft. Keep every quote, number, and claim.

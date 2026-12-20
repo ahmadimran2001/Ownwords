@@ -1,0 +1,17 @@
+{
+  "name": "ownwords",
+  "version": "0.1.0",
+  "description": "Edit English prose so it reads as the writer's own words without changing what it says.",
+  "author": {
+    "name": "ownwords"
+  },
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "ownwords",
+    "shortDescription": "Humanize a draft without changing what it says.",
+    "longDescription": "Edit English prose so it reads as the writer's own words. Keeps quotes, numbers, and claims. Does not invent facts or a persona.",
+    "developerName": "ownwords",
+    "category": "Writing"
+  }
+}
