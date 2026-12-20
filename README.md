@@ -16,6 +16,25 @@ ownwords is a skill for Claude, Codex / ChatGPT, Gemini, and Cursor.
 - If you paste a draft and ask it to **humanize**, it edits the machine-sounding parts and keeps what the draft says.
 - It keeps quotes, numbers, and claims. It does not invent facts, citations, or a persona. It is not a tool for bypassing AI detectors.
 
+## Research paper chapters and assignments
+
+If you give a topic and ask the model to write, the first reply should already be the chapter. You should not need a second "make this sound human" pass.
+
+Use this skill when you ask for:
+
+- a research paper chapter
+- an assignment
+- a literature review, methodology, or discussion section
+- an essay or report on a given topic
+
+Example:
+
+```
+Write the introduction chapter for a research paper on how small clinics schedule follow-up visits. Use only this topic. Do not invent studies or statistics.
+```
+
+The skill writes that chapter in a human academic voice. It uses the topic, your notes, and any sources you supplied. It does not invent authors, papers, years, quotations, or statistics. If a claim still needs a source, it leaves that gap instead of making one up.
+
 ## Install with one line
 
 You do not need to download a zip or copy skill folders by hand. Paste one line. The installer finds the AI apps on this computer and puts the skill in each app it finds.
@@ -93,12 +112,6 @@ Write a first draft:
 
 ```
 Write a short email telling the team the Friday demo moved to Monday.
-```
-
-Write a research-paper chapter or assignment from a topic:
-
-```
-Write the introduction chapter for a research paper on how small clinics schedule follow-up visits. Use only this topic. Do not invent studies or statistics.
 ```
 
 Humanize a draft you already have:
