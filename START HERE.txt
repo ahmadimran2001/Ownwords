@@ -5,15 +5,16 @@ Problem
 AI drafts often sound like a template. A second "make it human" pass often invents a voice or a fact.
 
 Solution
-Install ownwords. Ask it to write, or paste a draft and ask it to humanize.
-The first draft should already sound like a person. Quotes, numbers, and claims stay.
+Install ownwords. Ask it to write, including a research-paper chapter or assignment, or paste a draft and ask it to humanize.
+The first draft should already sound like a person. Quotes, numbers, claims, and citations stay. Do not invent sources.
 
 Windows, one line
 1. Open PowerShell
 2. Paste:
    irm https://raw.githubusercontent.com/ahmadimran2001/Ownwords/main/scripts/install-remote.ps1 | iex
 3. Restart Claude, Codex / ChatGPT, Gemini, or Cursor
-4. Ask: Write a short email about ...
+4. Ask: Write a chapter on ...
+   or: Write a short email about ...
    or: Humanize this:
 
 Mac or Linux, one line

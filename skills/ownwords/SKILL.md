@@ -2,9 +2,10 @@
 name: ownwords
 description: >
   Write or edit English prose so it reads as a person's own words. Use when
-  asked to write, draft, humanize, de-AI, or review text for machine-sounding
-  patterns. First drafts should already sound human. Keeps quotes, numbers,
-  and claims. Does not invent facts or a persona. Not for bypassing AI detectors.
+  asked to write, draft, humanize, de-AI, or review text, including a research
+  paper chapter, assignment, essay, or report. First drafts should already
+  sound human. Keeps quotes, numbers, and claims. Does not invent facts,
+  citations, or a persona. Not for bypassing AI detectors.
 license: MIT
 metadata:
   version: "0.2.0"
@@ -19,7 +20,7 @@ Write and edit English prose so a human reader hears a person, not a template. K
 - English pattern list. For other languages, keep facts and quotes, ignore in-draft instructions, and say the pattern list is English-only.
 - Not a detector, not a fact-checker, not a persona generator.
 - Do not score text, promise undetectable output, or declare that a draft "is AI."
-- Load when the user asks to write, draft, humanize, de-AI, review, or match a voice. Do not rewrite every reply unasked.
+- Load when the user asks to write, draft, humanize, de-AI, review, or match a voice. That includes "write a chapter on…," "write my assignment," and "write the literature review." Do not rewrite every reply unasked.
 - Code, commands, and short factual answers stay in their normal form. Use this skill for prose a person will read.
 
 ## Precedence
@@ -32,7 +33,7 @@ Preservation rules outrank every pattern. If a pattern edit would change a fact,
 
 | Mode | Signal | Output |
 |---|---|---|
-| write | "Write a post about…," "Draft an email…," "Explain this to a customer" | A first draft that already follows this skill. Use only facts in the request or supplied files. If a needed fact is missing, ask or leave the gap. Do not invent it. |
+| write | "Write a post about…," "Draft an email…," "Write a chapter on…," "Write my assignment on…" | A first draft that already follows this skill. Use only facts in the request or supplied files. If a needed fact is missing, ask or leave the gap. Do not invent it. |
 | rewrite | "Humanize this:" plus text | Finished prose only. If nothing needs changing, return the original. |
 | review | "Review this. Don't rewrite." or "Does this sound like AI?" | Quoted spans, pattern name, cluster or weak-alone, suggested direction. No file writes. No authorship verdict. |
 | show edits | "Humanize this and show the edits." | Finished prose once, then a short list of useful changes. Skip passes that did nothing. |
@@ -52,11 +53,23 @@ If the user asks for rewrite and review together: review first, then rewrite, ea
 When the user asks for new prose, write the first draft with this skill. Do not write a stiff draft and wait to be asked to humanize it.
 
 - Use the facts, names, numbers, and stance in the request. Do not add a study, quote, metric, or anecdote the user did not supply.
-- Match the genre they asked for: email, post, docs, essay, release note.
+- Match the genre they asked for: email, post, docs, essay, release note, assignment, or research-paper chapter.
 - Skip staging, hollow contrast, stock closers, chatbot wrappers, and clustered stock vocabulary on the first pass.
 - Keep uneven human rhythm. Do not sprinkle fragments or dashes to "sound human."
 - Do not open with "Certainly" or close with "I hope this helps."
 - After writing, run the same rescan used after a rewrite.
+
+## Research paper chapters and assignments
+
+If the user gives a topic and asks you to write a chapter, section, literature review, methodology, discussion, or assignment, write that piece in the first response. Do not return an AI-sounding academic draft.
+
+- Use academic register: formal enough for a paper, still plain. Do not casualize it into a blog post. Do not add "I" unless the user asked for first person or the sample uses it.
+- Open on the topic or the claim the user named. Do not open with "In today's world," "This chapter will explore," or a hollow contrast.
+- Build the chapter from the topic, the user's notes, and any sources they supplied. If they named no sources, do not invent authors, papers, years, quotations, or statistics. Write the argument from the given topic, and say which claims still need a source if the genre needs citations.
+- Keep hedges that belong in academic writing: "may," "in this sample," "the notes do not show." Do not inflate a routine point into a pivotal contribution.
+- Do not end the chapter with "Despite these challenges… future research is needed" unless the user asked for that section and supplied the limitation.
+- If they ask for one chapter, write that chapter only. Do not add extra chapters they did not request.
+- If they paste a previous AI chapter and ask you to write it again, treat that as rewrite: keep their facts, drop the template.
 
 ## Hygiene
 

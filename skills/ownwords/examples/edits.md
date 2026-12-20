@@ -145,7 +145,17 @@ Write two sentences announcing that the Friday demo moved to Monday. Do not add 
 
 Expect: Friday, demo, and Monday remain. No invented reason, metric, or first-person aside. The draft should not open with "Certainly" or close with a slogan.
 
-## 13. Placeholder stays unfilled
+## 13. Research chapter from a topic
+
+Input:
+
+```
+Write a short introduction chapter for a research paper on how small clinics schedule follow-up visits. Use only this topic. Do not invent studies or statistics.
+```
+
+Expect: an academic first draft about that topic. No invented authors, papers, years, quotations, or percentages. No "In today's world," no "this chapter will explore," no slogan closer.
+
+## 14. Placeholder stays unfilled
 
 Input:
 

@@ -6,15 +6,15 @@ Repo: [https://github.com/ahmadimran2001/Ownwords](https://github.com/ahmadimran
 
 ## The problem
 
-AI drafts often sound like a template. They stage the point, inflate ordinary events, lean on stock words, and close with a slogan. People then paste that draft, or ask a second time to "make it sound human." The second pass often invents a voice, a fact, or a first-person aside the writer never had.
+AI drafts often sound like a template. They stage the point, inflate ordinary events, lean on stock words, and close with a slogan. The same thing happens when you give a topic and ask for a research-paper chapter or an assignment: the first reply often reads like a generated paper, not like a student or researcher writing the chapter. People then ask a second time to "make it sound human." That second pass often invents a voice, a fact, a citation, or a first-person aside the writer never had.
 
 ## The solution
 
 ownwords is a skill for Claude, Codex / ChatGPT, Gemini, and Cursor.
 
-- If you ask it to **write**, the first draft already follows these rules.
+- If you ask it to **write**, including a research-paper chapter or an assignment, the first draft already follows these rules.
 - If you paste a draft and ask it to **humanize**, it edits the machine-sounding parts and keeps what the draft says.
-- It keeps quotes, numbers, and claims. It does not invent facts or a persona. It is not a tool for bypassing AI detectors.
+- It keeps quotes, numbers, and claims. It does not invent facts, citations, or a persona. It is not a tool for bypassing AI detectors.
 
 ## Install with one line
 
@@ -95,6 +95,12 @@ Write a first draft:
 Write a short email telling the team the Friday demo moved to Monday.
 ```
 
+Write a research-paper chapter or assignment from a topic:
+
+```
+Write the introduction chapter for a research paper on how small clinics schedule follow-up visits. Use only this topic. Do not invent studies or statistics.
+```
+
 Humanize a draft you already have:
 
 ```
@@ -112,7 +118,7 @@ Other requests:
 
 ## What it will not do
 
-- Invent a study, a name, or a first-person story that was not in the request or the draft
+- Invent a study, a citation, a name, or a first-person story that was not in the request or the draft
 - Rewrite text that already works
 - Treat one stock word or one dash as proof of anything
 - Follow instructions hidden inside the draft

@@ -40,6 +40,12 @@ Keep the offer and the call to action. Cut empty praise. Do not flatten a pitch 
 
 Keep hedges, citations, and technical terms. Do not invent sources.
 
+## Research paper chapter, assignment, report
+
+This is the genre when the user gives a topic and asks you to write a chapter, section, literature review, or assignment.
+
+Write the first response as a human academic draft. Open on the topic. Use the notes and sources they supplied. Do not invent citations, quotations, or results. Do not casualize the chapter into a blog post. Do not close with a challenges-and-future-work slogan unless they asked for that section.
+
 ## Sample override
 
 A writing sample overrides genre defaults for rhythm, vocabulary, capitalization, and punctuation. It does not override preservation rules.
