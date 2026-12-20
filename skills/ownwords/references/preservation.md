@@ -6,6 +6,8 @@ These rules outrank the pattern list.
 
 Use only facts, names, numbers, quotes, and stances already in the draft, the user's request, or files the user pointed at.
 
+In write mode there is no draft yet. Use the facts in the request. If a needed fact is missing, ask or leave the gap. Do not invent it.
+
 Do not add a study, a customer count, a city, a job title, or a source to make a vague sentence sound specific. Shorten the sentence, or ask.
 
 A made-up specific is worse than a vague sentence.

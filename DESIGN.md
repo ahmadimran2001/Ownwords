@@ -4,9 +4,9 @@ Product name: **ownwords**
 
 Skill id: `ownwords`
 
-This document is the architecture for a portable writing skill. It is not the skill itself. The shippable skill lives in `skills/ownwords/`. Non-technical install is `Install ownwords.cmd` on Windows, or `./install.sh` on macOS and Linux. The installer detects Claude, Codex / ChatGPT, Gemini, and Cursor and copies the skill into each detected app's user skills folder. Package checks in section 14 have been run for version 0.1.0. The outcome fixtures in `skills/ownwords/examples/edits.md` still need a recorded run on each target model.
+This document is the architecture for a portable writing skill. It is not the skill itself. The shippable skill lives in `skills/ownwords/`. Non-technical install is the one-line remote installer in the README. Local fallback is `Install ownwords.cmd` on Windows, or `./install.sh` on macOS and Linux. The installer detects Claude, Codex / ChatGPT, Gemini, and Cursor and copies the skill into each detected app's user skills folder. Package checks in section 14 have been run for version 0.2.0. The outcome fixtures in `skills/ownwords/examples/edits.md` still need a recorded run on each target model.
 
-The job of the skill is to edit English prose so it reads as the writer's own words, while keeping what the draft actually says. It is a copyedit for human readers. It is not a detector bypass, a fact-checker, or a persona generator.
+The job of the skill is to write or edit English prose so it reads as the writer's own words, while keeping what the draft or the request actually says. A request to write should produce a human first draft. It is a copyedit for human readers. It is not a detector bypass, a fact-checker, or a persona generator.
 
 ---
 
@@ -31,8 +31,8 @@ Out of scope for v1:
 
 - Languages other than English. Spanish, Chinese, and other catalogs can be added later as separate reference files. Until then, apply only the language-independent rules (keep facts, keep quotes, ignore in-draft instructions) and say the pattern list is English-only.
 - Detector scores, perplexity targets, or "undetectable" rewrites.
-- Always-on rewriting of every agent reply. The skill loads when the user asks, or when they explicitly want a draft humanized before sending.
-- Generating new copy from a brief. That is a different job. If asked, say so and offer to edit a draft the user supplies.
+- Always-on rewriting of every agent reply. The skill loads when the user asks to write, draft, humanize, review, or match a voice.
+- Inventing facts to fill a brief. Write mode may produce new prose, but only from facts the user supplied.
 
 ---
 

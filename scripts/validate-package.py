@@ -13,7 +13,7 @@ SKILL = SKILL_DIR / "SKILL.md"
 PATTERNS = SKILL_DIR / "references" / "patterns.md"
 README = ROOT / "README.md"
 CHANGELOG = ROOT / "CHANGELOG.md"
-VERSION = "0.1.0"
+VERSION = "0.2.0"
 WORD_CAP = 5000
 LINE_CAP = 500
 
@@ -69,7 +69,7 @@ def main() -> int:
     readme = README.read_text(encoding="utf-8")
     changelog = CHANGELOG.read_text(encoding="utf-8")
     if VERSION not in readme or VERSION not in changelog:
-        fail("version 0.1.0 must appear in README and CHANGELOG")
+        fail("version 0.2.0 must appear in README and CHANGELOG")
 
     required = [
         SKILL_DIR / "references" / "vocabulary.md",
@@ -78,7 +78,17 @@ def main() -> int:
         SKILL_DIR / "examples" / "edits.md",
         ROOT / "Install ownwords.cmd",
         ROOT / "scripts" / "install.py",
+        ROOT / "scripts" / "install-remote.ps1",
+        ROOT / "scripts" / "install-remote.sh",
+        ROOT / "scripts" / "uninstall-remote.ps1",
+        ROOT / "scripts" / "uninstall-remote.sh",
     ]
+    if "ahmadimran2001/Ownwords" not in readme:
+        fail("README must name the GitHub repo")
+    if "The problem" not in readme or "The solution" not in readme:
+        fail("README must state the problem and the solution")
+    if "write" not in text.lower():
+        fail("SKILL.md must include write mode")
     for path in required:
         if not path.is_file():
             fail(f"missing {path.relative_to(ROOT)}")

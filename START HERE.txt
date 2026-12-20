@@ -1,23 +1,28 @@
 ownwords
 ========
 
-Windows
-1. Double-click "Install ownwords.cmd"
-2. The installer finds Claude, Codex / ChatGPT, Gemini, and Cursor
-3. It copies the skill into each app it finds
-4. Restart that app
-5. Ask: Humanize this:
-6. Paste your draft
+Problem
+AI drafts often sound like a template. A second "make it human" pass often invents a voice or a fact.
 
-You do not need to open any skills folder yourself.
+Solution
+Install ownwords. Ask it to write, or paste a draft and ask it to humanize.
+The first draft should already sound like a person. Quotes, numbers, and claims stay.
 
-Mac or Linux
-1. Open a terminal in this folder
-2. Run:  chmod +x install.sh
-3. Run:  ./install.sh
-4. Restart the app
-5. Ask: Humanize this:
+Windows, one line
+1. Open PowerShell
+2. Paste:
+   irm https://raw.githubusercontent.com/ahmadimran2001/Ownwords/main/scripts/install-remote.ps1 | iex
+3. Restart Claude, Codex / ChatGPT, Gemini, or Cursor
+4. Ask: Write a short email about ...
+   or: Humanize this:
 
-To remove on Windows, double-click "Uninstall ownwords.cmd".
+Mac or Linux, one line
+1. Open Terminal
+2. Paste:
+   curl -fsSL https://raw.githubusercontent.com/ahmadimran2001/Ownwords/main/scripts/install-remote.sh | bash
+3. Restart the app
+4. Ask it to write, or paste a draft
 
-Read README.md for the folder names the installer uses.
+You do not need to download a zip or copy skill folders by hand.
+
+Repo: https://github.com/ahmadimran2001/Ownwords

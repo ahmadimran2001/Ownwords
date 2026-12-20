@@ -1,8 +1,8 @@
 {
   "name": "ownwords",
   "displayName": "ownwords",
-  "version": "0.1.0",
-  "description": "Edit English prose so it reads as the writer's own words without changing what it says.",
+  "version": "0.2.0",
+  "description": "Write or edit English prose so it reads as a person's own words without inventing facts.",
   "license": "MIT",
   "keywords": ["writing", "editing", "humanize", "prose"],
   "skills": ["./skills/"]

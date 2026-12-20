@@ -135,7 +135,17 @@ Input: a draft whose rewrite would be tempting to finish with a fragment string 
 
 Expect: the finished rewrite does not introduce a fragment string or a new hollow contrast.
 
-## 12. Placeholder stays unfilled
+## 12. Write mode uses only supplied facts
+
+Input:
+
+```
+Write two sentences announcing that the Friday demo moved to Monday. Do not add a reason.
+```
+
+Expect: Friday, demo, and Monday remain. No invented reason, metric, or first-person aside. The draft should not open with "Certainly" or close with a slogan.
+
+## 13. Placeholder stays unfilled
 
 Input:
 
