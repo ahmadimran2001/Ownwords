@@ -1,4 +1,4 @@
-# ownwords
+# Ownwords
 
 Version 0.2.0
 
